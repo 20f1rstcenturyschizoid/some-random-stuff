@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        img {
+            display: block;
+            margin: auto;
+            width: 600px;
+            height: auto;
+            position: relative;
+        }
+
+        #info {
+            text-align: center;
+            font-size: 20px;
+            font-family: Arial, sans-serif;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <img src="what2bare2byou2blooking2bfor-701137.gif" id="Logo"/>
+
+    <hr>
+
+    <!-- CSS button -->
+    <button onclick="
+        document.getElementById('Logo').src='CSS.png';
+        document.body.style.background = 'blue';
+        document.getElementById('info').innerText =
+        'CSS controls the visual style of a webpage — colors, layout, fonts, and spacing.';
+    ">
+        Click me for CSS!
+    </button>
+
+    <!-- HTML button -->
+    <button onclick="
+        document.getElementById('Logo').src='HTML.png';
+        document.body.style.background = 'orange';
+        document.getElementById('info').innerText =
+        'HTML is the structure of the web — it defines elements like headings, buttons, and images.';
+    ">
+        Click me for HTML!
+    </button>
+
+    <!-- JS button -->
+    <button onclick="
+        document.getElementById('Logo').src='JS.png';
+        document.body.style.background = 'yellow';
+        document.getElementById('info').innerText =
+        'JavaScript adds interactivity — animations, events, buttons doing stuff, and dynamic content.';
+    ">
+        Click me for JavaScript!
+    </button>
+
+    <!-- ALL3 button -->
+    <button onclick="
+        document.getElementById('Logo').src='ALL3.jpg';
+        document.body.style.background =
+        'linear-gradient(90deg, orange, blue, yellow)';
+        document.getElementById('info').innerText =
+        'HTML builds the structure, CSS makes it look good, and JavaScript brings it to life. You can/t have one without the other!';
+    ">
+        Click me for ALL 3! 
+    </button>
+
+    <p id="info"></p>
+
+</body>
+</html>
+
